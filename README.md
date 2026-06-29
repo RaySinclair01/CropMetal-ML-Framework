@@ -82,7 +82,9 @@ python multi_target_regression.py
 
 The script runs non-interactively (`matplotlib.use('Agg')`) and will log its progress directly to the console. The process may take some time depending on your hardware, primarily during the Bayesian optimization and SHAP value calculation phases.
 
-
+Citation
+If you use this code or the associated models in your research, please cite our paper:
+"Strong environmental governance can drive a just transition in legacy mining regions: evidence from China's green-development model"
 
 ## License
 
