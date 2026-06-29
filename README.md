@@ -55,7 +55,7 @@ This project is developed in Python 3.8+. Ensure you have Python installed. We h
 1. Clone the repository:
 
 ```bash
-git clone [https://github.com/YourUsername/CropMetal-ML-Framework.git](https://github.com/YourUsername/CropMetal-ML-Framework.git)
+git clone [https://github.com/RaySinclair01/CropMetal-ML-Framework.git](https://github.com/RaySinclair01/CropMetal-ML-Framework.git)
 cd CropMetal-ML-Framework
 
 ```
