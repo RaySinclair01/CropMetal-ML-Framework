@@ -37,7 +37,7 @@ To maximize the predictive accuracy and robustness of this approach, we implemen
 │   ├── model_comparison_R2.png   # Performance heatmaps and bar charts
 │   ├── pred_vs_true_*.png        # Scatter plots of predicted vs. actual values
 │   └── *.pkl                     # Serialized models, imputers, and label encoders
-├── 重金属处理数据.xlsx            # Dataset containing environmental inputs and crop HM targets
+├── heavy_metal_dataset.xlsx            # Dataset containing environmental inputs and crop HM targets
 ├── multi_target_regression.py    # Main Python script for the multi-target modeling workflow
 ├── requirements.txt              # Required Python libraries
 └── README.md                     # This file
