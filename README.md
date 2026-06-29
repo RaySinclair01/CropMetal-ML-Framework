@@ -69,7 +69,7 @@ pip install pandas numpy scikit-learn matplotlib seaborn xgboost lightgbm shap s
 
 ### Usage
 
-1. **Place the Dataset:** Ensure your dataset `重金属处理数据.xlsx` is placed in the root directory of the cloned repository. The script is configured to read this file directly.
+1. **Place the Dataset:** Ensure your dataset `heavy_metal_dataset.xlsx` is placed in the root directory of the cloned repository. The script is configured to read this file directly.
 * *Note: The target variables must be prefixed with `Y_` (e.g., `Y_Cd`, `Y_As`), and all other columns will be automatically treated as input features.*
 
 
